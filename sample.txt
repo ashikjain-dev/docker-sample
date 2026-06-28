@@ -1,0 +1,62 @@
+/opt/kafka/bin/kafka-console-consumer.sh \
+  --bootstrap-server kafka-1:9092 \
+  --topic test \
+  --from-beginning \
+  --formatter-property print.key=true \
+  --formatter-property key.separator="-"
+
+
+/opt/kafka/bin/kafka-console-consumer.sh \
+  --bootstrap-server kafka-1:9092 \
+  --topic test \
+  --from-beginning \
+  --formatter-property print.key=true \
+  --formatter-property key.separator=" : "
+^CProcessed a total of 0 messages
+
+
+
+
+/opt/kafka/bin/kafka-console-consumer.sh \
+  --bootstrap-server kafka-1:9092 \
+  --topic test \
+  --from-beginning \
+  --formatter-property print.key=true \
+  --formatter-property key.separator=" : "
+
+
+  /opt/kafka/bin/kafka-console-consumer.sh \
+  --bootstrap-server kafka-1:9094,kafka-2:9094 \
+  --topic test \
+  --from-beginning \
+  --formatter-property print.key=true \
+  --group terminal-group-2 \
+  --formatter-property print.partition=true \
+  --formatter-property key.separator=" : "
+
+
+
+
+  /opt/kafka/bin/kafka-console-consumer.sh \
+  --bootstrap-server localhost:9092 \
+  --topic test1 \
+  --from-beginning \
+  --formatter-property print.key=true \
+  --group terminal-group \
+  --formatter-property key.separator="-"
+
+  /opt/kafka/bin/kafka-console-consumer.sh \
+  --bootstrap-server kafka:9094 \
+  --topic test \
+  --from-beginning \
+  --formatter-property print.key=true \
+  --group terminal-group \
+  --formatter-property key.separator="-"
+
+
+
+  /opt/kafka/bin/kafka-console-consumer.sh \
+  --bootstrap-server localhost:9092 \
+  --topic test \
+  --from-beginning \
+  --partition 0
